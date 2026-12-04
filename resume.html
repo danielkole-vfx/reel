@@ -11,7 +11,7 @@
 nav a[aria-current=page]{text-decoration:underline;text-decoration-color:var(--link)}
 .resume-intro{border-top:1px solid var(--rule);padding-top:1.5rem}
 .resume-intro h2{font-size:clamp(1.65rem,3vw,2.2rem);letter-spacing:-.03em;line-height:1.15;margin-bottom:.55rem}
-.resume-intro p,.resume-entries p:last-child{max-width:65ch}
+.resume-intro p,.resume-entries p:not(.resume-role):not(.resume-meta){max-width:65ch}
 .resume-section{margin-top:clamp(1.9rem,4vw,3rem);padding-top:1.1rem;border-top:1px solid var(--rule);display:grid;grid-template-columns:minmax(8rem,.68fr) minmax(0,2fr);gap:.8rem 1.8rem}
 .resume-section h2{font-size:1.125rem;font-weight:670}
 .resume-section h3{font-size:1.07rem;font-weight:670}
@@ -19,7 +19,7 @@ nav a[aria-current=page]{text-decoration:underline;text-decoration-color:var(--l
 .resume-entries li{padding:1rem 0;border-bottom:1px solid var(--rule)}
 .resume-entries li:first-child{padding-top:0}.resume-entries li:last-child{border-bottom:0;padding-bottom:0}
 .resume-role{margin-top:.16rem}.resume-meta{color:var(--muted);font-size:.9rem;margin-top:.15rem}
-.resume-entries p:last-child{margin-top:.4rem;color:var(--muted)}
+.resume-entries p:not(.resume-role):not(.resume-meta){margin-top:.4rem;color:var(--muted)}
 cite{font-style:normal;color:var(--ink)}
 @media(max-width:640px){.resume-section{grid-template-columns:1fr}.resume-intro{padding-top:1.05rem}}
 @media print{body{background:white;color:black}.page{width:100%;padding:0}h1{font-size:25pt}.mast{padding:0 0 .5rem}.resume-intro{padding-top:.6rem}.resume-section{margin-top:1rem;padding-top:.6rem}.resume-section h2{font-size:12pt}.resume-section h3{font-size:11pt}.resume-entries li{padding:.4rem 0;break-inside:avoid}.resume-entries p:last-child,.resume-meta,.mast p,cite{color:inherit}nav,.skip{display:none}}
@@ -34,7 +34,7 @@ cite{font-style:normal;color:var(--ink)}
   <main id="main" tabindex="-1">
     <section class="resume-intro" aria-labelledby="resume-title">
       <h2 id="resume-title">Résumé</h2>
-      <p>I specialize in character rigging and simulation for film, including cloth, hair, muscle, skin, and rigid bodies.</p>
+      <p>Character TD with experience in asset setup and simulation, including cloth and hair, muscle and skin, rigid body dynamics, and character rigging for animation across a variety of DCCs.</p>
     </section>
     <section class="resume-section" aria-labelledby="experience-title">
       <h2 id="experience-title">Experience</h2>
@@ -43,11 +43,13 @@ cite{font-style:normal;color:var(--ink)}
           <h3>Walt Disney Animation Studios</h3>
           <p class="resume-role">Technical Animation Artist and Supervisor</p>
           <p class="resume-meta">February 2019 – Present · Burbank, CA</p>
-          <p>Co-supervised a technical animation team of more than 60 artists on <cite>Zootopia 2</cite> and supervised technical animation on <cite>Strange World</cite>. Mentored new hires and helped develop and test simulation rigs, tools, and workflows ahead of shot production. Worked across departments to plan cloth, hair, and soft-body simulation for individual sequences.</p>
+          <p>Technical Animation artist and supervisor. Co-supervised Zootopia 2 (previously supervised Strange World). Cloth, hair, and softbody simulation.</p>
+          <p>Planning, shepherding, and contributing to technical development, workflow design, and tooling to best prepare for a project’s anticipated needs in the lead-up to shot production. Testing simulation rigs in collaboration with the Sim team.</p>
+          <p>Strategizing how best to approach the unique challenges of each sequence internally to the department and in coordination with upstream and downstream teams. Mentoring new hires. Co-led a team of more than 60 artists on Zootopia 2.</p>
         </li>
         <li>
-          <h3>Blur Studio</h3>
-          <p class="resume-role">Hair, Cloth, and Rigging TD</p>
+          <h3>Blur Studios</h3>
+          <p class="resume-role">Hair / Cloth and Rigging TD</p>
           <p class="resume-meta">October 2018 – February 2019 · Culver City, CA</p>
           <p>Returned to Blur as a rigging and simulation artist.</p>
         </li>
@@ -55,25 +57,25 @@ cite{font-style:normal;color:var(--ink)}
           <h3>Industrial Light &amp; Magic</h3>
           <p class="resume-role">Lead Creature TD</p>
           <p class="resume-meta">November 2014 – October 2018 · Vancouver, BC</p>
-          <p>Built character rigs and set up cloth, hair, soft-body, and rigid-body simulations in Maya and ILM’s proprietary tools. Assigned and reviewed shots, mentored new hires, and worked with other departments to resolve technical issues.</p>
+          <p>Cloth, hair, softbody, and rigid body simulation and setup, as well as rigging in Maya and in ILM’s proprietary software. Mentoring new hires, assigning and evaluating shots, resolving technical issues, and strategizing across departments.</p>
         </li>
         <li>
-          <h3>Blur Studio</h3>
-          <p class="resume-role">Hair, Cloth, and Rigging TD</p>
-          <p class="resume-meta">July – September 2014 · Culver City, CA</p>
-          <p>Freelance simulation and rigging work in Blur’s 3ds Max and Softimage pipeline.</p>
+          <h3>Blur Studios</h3>
+          <p class="resume-role">Hair / Cloth and Rigging TD</p>
+          <p class="resume-meta">July 2014 – September 2014 · Culver City, CA</p>
+          <p>Simulation and rigging artist. During a short freelance gig, quickly learned Blur’s pipeline including 3ds Max and Softimage.</p>
         </li>
         <li>
           <h3>Rhythm &amp; Hues Studios</h3>
           <p class="resume-role">Technical Animation TD / Supervisor and Character Rigging TD</p>
           <p class="resume-meta">December 2008 – November 2013 · El Segundo, CA</p>
-          <p>Set up and simulated cloth, hair, skin, and muscle. Co-supervised the Los Angeles team on <cite>Alvin and the Chipmunks: Chipwrecked</cite> and <cite>Percy Jackson: Sea of Monsters</cite>, and led the Hyderabad team on <cite>Life of Pi</cite>.</p>
+          <p>Cloth, hair, skin, and muscle simulation and setup in R&amp;H’s proprietary software. Co-supervised the Los Angeles team for Alvin and the Chipmunks 3 and Percy Jackson 2, and led the Hyderabad team for Life of Pi.</p>
         </li>
       </ol>
     </section>
     <section class="resume-section" aria-labelledby="education-title">
       <h2 id="education-title">Education</h2>
-      <div><h3>University of Central Florida</h3><p>BA in Digital Media, with a focus in Animation &amp; Visual Effects</p><p class="resume-meta">May 2008</p></div>
+      <div><h3>University of Central Florida</h3><p>Bachelor of Arts</p><p>Graduated May 2008. Digital Media Major, Animation &amp; Visual Effects focus.</p></div>
     </section>
   </main>
 </div>
