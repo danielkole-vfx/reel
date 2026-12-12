@@ -42,7 +42,9 @@ figure{grid-column:2;grid-row:1/3;min-width:0}
 .play svg{width:46%;height:46%;margin-left:4px}
 .poster:hover .play,.poster:focus-visible .play{background:var(--ink);color:var(--paper)}
 iframe{display:block;border:0;width:100%;height:100%}
-#screen iframe{background:#0c0d0d}
+#screen iframe{background:#000;clip-path:inset(0 2px);outline:none}
+#screen:has(iframe){background:#000}
+#screen.keyboard-player:focus-within,#screen:has(iframe:focus-visible){outline:2px solid var(--link);outline-offset:3px}
 figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:4px 16px;flex-wrap:wrap;padding-top:12px;color:var(--dim);font-size:14px}
 figcaption>div{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
 figcaption h2{font-size:17px;color:var(--ink);letter-spacing:-.02em}
@@ -347,6 +349,7 @@ const reelUrl = 'https://vimeo.com/285751393';
 let timer;
 function restorePlayer(failed = false){
  clearTimeout(timer);
+ screen.classList.remove("keyboard-player");
  screen.replaceChildren(poster);
  info.hidden = !failed;
  if(failed){
@@ -367,6 +370,7 @@ poster.addEventListener('click',event=>{
  frame.allow = 'autoplay; fullscreen; picture-in-picture; encrypted-media';
  frame.allowFullscreen = true;
  frame.src = playerOrigin + '/video/285751393?autoplay=1&dnt=1&title=0&byline=0&portrait=0';
+ screen.classList.toggle("keyboard-player",keyboardActivation);
  screen.replaceChildren(frame);
  if(keyboardActivation) frame.focus({preventScroll:true});
  info.hidden=false;
